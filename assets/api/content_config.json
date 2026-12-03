@@ -1,0 +1,113 @@
+{
+  "version": 1,
+  "remote_config_url": "",
+  "cache_ttl_minutes": 30,
+  "categories": [
+    {
+      "category_id": "rec",
+      "name": "推荐",
+      "mode": "adult",
+      "filter": "audio",
+      "min_duration_sec": 300,
+      "queries": [
+        { "source": "up", "up_mids": [19566500] },
+        { "source": "search", "keyword": "有声小说 全集", "order": "click", "scope": "video" }
+      ],
+      "blacklist_up_mids": []
+    },
+    {
+      "category_id": "xiaoshuo",
+      "name": "有声书",
+      "mode": "adult",
+      "filter": "audio",
+      "min_duration_sec": 300,
+      "queries": [
+        { "source": "series", "series_ids": ["season:1683170"] },
+        { "source": "search", "keyword": "有声小说", "order": "click", "scope": "video" },
+        { "source": "search", "keyword": "有声书 全集", "scope": "video" }
+      ],
+      "blacklist_up_mids": []
+    },
+    {
+      "category_id": "xiangsheng",
+      "name": "相声曲艺",
+      "mode": "adult",
+      "filter": "audio",
+      "min_duration_sec": 300,
+      "queries": [
+        { "source": "search", "keyword": "相声", "order": "click", "scope": "video" },
+        { "source": "search", "keyword": "评书", "scope": "video" }
+      ],
+      "blacklist_up_mids": []
+    },
+    {
+      "category_id": "jiangshu",
+      "name": "讲书",
+      "mode": "adult",
+      "filter": "plain",
+      "min_duration_sec": 300,
+      "queries": [
+        { "source": "search", "keyword": "讲书", "scope": "video" },
+        { "source": "search", "keyword": "好书推荐", "scope": "video" }
+      ],
+      "blacklist_up_mids": []
+    },
+    {
+      "category_id": "music",
+      "name": "音乐",
+      "mode": "adult",
+      "filter": "plain",
+      "min_duration_sec": 180,
+      "queries": [
+        { "source": "search", "keyword": "纯音乐", "order": "click", "scope": "video" },
+        { "source": "search", "keyword": "音乐合集", "scope": "video" }
+      ],
+      "blacklist_up_mids": []
+    },
+    {
+      "category_id": "boke",
+      "name": "播客",
+      "mode": "adult",
+      "filter": "plain",
+      "min_duration_sec": 300,
+      "queries": [
+        { "source": "search", "keyword": "播客", "order": "click", "scope": "video" },
+        { "source": "search", "keyword": "播客 电台", "scope": "video" }
+      ],
+      "blacklist_up_mids": []
+    },
+    {
+      "category_id": "yingyu",
+      "name": "英语听力",
+      "mode": "adult",
+      "filter": "plain",
+      "min_duration_sec": 180,
+      "queries": [
+        { "source": "search", "keyword": "英语听力", "order": "click", "scope": "video" },
+        { "source": "search", "keyword": "VOA 慢速英语", "scope": "video" },
+        { "source": "search", "keyword": "BBC 英语", "scope": "video" }
+      ],
+      "blacklist_up_mids": []
+    }
+  ],
+  "featured": [
+    {
+      "title": "高分有声书精选",
+      "subtitle": "编辑每周人工核对",
+      "keyword": "有声书 高分 全集",
+      "emoji": "📚"
+    },
+    {
+      "title": "经典评书专场",
+      "subtitle": "单田芳 / 田连元",
+      "keyword": "评书 全集",
+      "emoji": "📻"
+    },
+    {
+      "title": "睡前放松纯音乐",
+      "subtitle": "助眠 · 解压",
+      "keyword": "纯音乐 助眠",
+      "emoji": "🌙"
+    }
+  ]
+}
